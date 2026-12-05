@@ -1,30 +1,18 @@
 class Solution {
-
-    public static void reverseArray(int[] arr, int start, int end) {
-
-        while (start < end) {
-
-            int temp = arr[start];
-            arr[start] = arr[end];
-            arr[end] = temp;
-
-            start++;
-            end--;
+    public static int[] rotateArr(int start, int end, int[] nums){
+            while(start < end){
+                int temp = nums[start];
+                nums[start] = nums[end];
+                nums[end] = temp;
+                start++;
+                end--;
+            }
+            return nums;
         }
-    }
-
-    public int[] rotate(int[] arr, int k) {
-
-        int n = arr.length;
-
-        k = k % n;
-
-        reverseArray(arr, 0, n - 1);
-
-        reverseArray(arr, 0, k - 1);
-
-        reverseArray(arr, k, n - 1);
-
-        return arr;
+    public void rotate(int[] nums, int k) {
+        k= k%nums.length;
+        rotateArr(0,nums.length-1,nums);
+        rotateArr(0,k-1,nums);
+        rotateArr(k,nums.length-1,nums);
     }
 }
