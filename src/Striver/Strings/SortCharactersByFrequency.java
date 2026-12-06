@@ -20,7 +20,6 @@ public class SortCharactersByFrequency {
                 str.append(ch);
             }
         }
-
         return str.toString();
     }
     static void main() {

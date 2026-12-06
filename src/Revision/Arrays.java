@@ -29,17 +29,17 @@ public class Arrays {
     }
     static int findSecoundMax(int[] arr){
         int largest = Integer.MIN_VALUE;
-        int secondlargest = Integer.MIN_VALUE;
+        int secondLar = Integer.MIN_VALUE;
 
-        for(int ele : arr){
-            if(ele > largest){
-                secondlargest = largest;
+        for (int ele : arr){
+            if (ele > largest){
+                secondLar = largest;
                 largest = ele;
-            } else if (ele > secondlargest  && ele < largest) {
-                secondlargest = ele;
+            } else if (ele < largest && ele > secondLar) {
+                secondLar = ele;
             }
         }
-        return secondlargest;
+        return secondLar;
     }
     static int findSecondMin(int[] arr){
         int smallest = Integer.MAX_VALUE;

@@ -38,7 +38,7 @@ public class intersection_of_two_Arrays {
         }
         return res;
     }
-    static void main() {
+    static void main()  {
         int[] nums1 = {1,2,2,1};
         int[] nums2 = {2,2};
         System.out.println(Arrays.toString(solution_brute(nums1, nums2)));

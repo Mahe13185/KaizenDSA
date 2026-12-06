@@ -21,7 +21,6 @@ public class HighestOccurringElementinanArray {
            }
        }
        return  ans;
-
     }
 
     static void main() {
