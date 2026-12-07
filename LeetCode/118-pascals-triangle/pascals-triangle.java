@@ -7,8 +7,7 @@ class Solution {
                 if(j==0 || j==i){
                     row.add(1);
                 }else{
-                    int value = res.get(i-1).get(j-1) + res.get(i-1).get(j);
-                    row.add(value);
+                    row.add(res.get(i-1).get(j-1) + res.get(i-1).get(j));
                 }
             }
             res.add(row);
