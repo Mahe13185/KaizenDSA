@@ -19,8 +19,8 @@ class Solution {
             }
         }
         int total = 0;
-        while(!st.isEmpty()){
-            total += st.pop();
+        for(int ele : st){
+            total += ele;
         }
         return total;
 
