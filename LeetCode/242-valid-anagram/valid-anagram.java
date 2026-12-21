@@ -1,20 +1,27 @@
 class Solution {
     public boolean isAnagram(String s, String t) {
-        
-        char[] str = s.toCharArray();
-        char[] str2 = t.toCharArray();
+        if(s.length() != t.length()) return false;
+        int[] arr = new int[26];
+        for(int i=0;i<s.length();i++){
+            arr[s.charAt(i) - 'a']++;
+            arr[t.charAt(i) - 'a']--;
+        }
+        for(int count : arr){
+            if(count != 0)
+                return false;
+        }
+        return true;
 
-        Arrays.sort(str);
-        Arrays.sort(str2);
+
+        // char[] str = s.toCharArray();
+        // char[] str2 = t.toCharArray();
+
+        // Arrays.sort(str);
+        // Arrays.sort(str2);
 
         // if(str.equals(str2)) return true;
 
-        return Arrays.equals(str,str2);
-
-
-
-
-
+        // return Arrays.equals(str,str2);
 
         // if(s.length() != t.length()) return false;
         // HashMap<Character,Integer> seen = new HashMap<>();
@@ -30,5 +37,7 @@ class Solution {
         //     if(value != 0) return false;
         // }
         // return true;
+
+        
     }
 }
