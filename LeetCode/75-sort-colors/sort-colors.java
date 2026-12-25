@@ -3,10 +3,8 @@ class Solution {
         int low = 0;
         int n = arr.length;
         int high = n - 1;
-
         int curr = 0;
-
-        for(int i=0;i<n;i++){
+        while(curr<=high){
             if(arr[curr] == 0){
                 int temp = arr[low];
                 arr[low] = arr[curr];
