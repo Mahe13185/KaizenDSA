@@ -1,5 +1,10 @@
 class Solution {
     public int longestConsecutive(int[] nums) {
+        
+        
+        
+
+        // O(n2);
         int n = nums.length;
         if (n==0) return 0;
         int largest = 1;
